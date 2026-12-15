@@ -107,6 +107,7 @@ If you find this repository helpful, please consider giving it a **star** ⭐.
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0063-unique-paths-ii](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0198-house-robber) |
@@ -183,6 +184,7 @@ If you find this repository helpful, please consider giving it a **star** ⭐.
 | [0027-remove-element](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0063-unique-paths-ii) |
@@ -397,6 +399,7 @@ If you find this repository helpful, please consider giving it a **star** ⭐.
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0224-basic-calculator](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0225-implement-stack-using-queues) |
 | [0316-remove-duplicate-letters](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0316-remove-duplicate-letters) |
@@ -409,6 +412,7 @@ If you find this repository helpful, please consider giving it a **star** ⭐.
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0316-remove-duplicate-letters) |
 | [0456-132-pattern](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0456-132-pattern) |
 | [0654-maximum-binary-tree](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0654-maximum-binary-tree) |
@@ -462,6 +466,7 @@ If you find this repository helpful, please consider giving it a **star** ⭐.
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0075-sort-colors) |
 | [0142-linked-list-cycle-ii](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/ankur-ctrl-z/LeetCode-Questions/tree/master/1855-maximum-distance-between-a-pair-of-values) |
